@@ -40,3 +40,5 @@ coverage/
 playwright-report/
 test-results/
 web-ext-artifacts/
+
+.tigerstyle_cache/
